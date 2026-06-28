@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only src/server.ts",
+    "worker": "ts-node-dev --respawn --transpile-only src/workers/shopperWorker.ts",
+    "build": "tsc",
+    "start": "node dist/server.js"
+  }
+}
